@@ -1,0 +1,19 @@
+MINHAS FINANÇAS — PACOTE WEB INSTALÁVEL
+
+Conteúdo:
+- index.html: aplicativo financeiro
+- manifest.webmanifest: identidade e configuração de instalação
+- sw.js: cache para funcionamento offline após a primeira visita
+- icon-192.png e icon-512.png: ícones
+
+PUBLICAÇÃO:
+1. Publique todos estes arquivos juntos em um serviço de hospedagem estática com HTTPS.
+2. A página inicial deve abrir em https://SEU-ENDERECO/ (index.html).
+3. No iPhone, abra esse endereço no Safari.
+4. Toque em Compartilhar > Adicionar à Tela de Início > Adicionar.
+
+OBSERVAÇÕES:
+- Não exige instalar outro aplicativo.
+- O iPhone adiciona um ícone/atalho de aplicativo à tela inicial; isto não é um widget nativo do iOS.
+- Os dados financeiros continuam guardados localmente no navegador/dispositivo. Esta versão não sincroniza automaticamente entre notebook e iPhone.
+- Para segurança, faça exportações de backup regularmente.
